@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "websecscan"
+version = "1.0.0"
+description = "Passive, non-destructive website security scanner: HTTP headers, TLS/certificate, cookies, CORS, and common sensitive-file exposure checks with console/JSON/HTML reports."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "sudo-root-750" }]
+keywords = ["security", "scanner", "pentest", "owasp", "http-headers", "tls", "cors", "website-security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+websecscan = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "config", "version"]

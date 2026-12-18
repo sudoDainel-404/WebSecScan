@@ -1,0 +1,2 @@
+# Optional, only needed if you want to run/extend the test scripts under tests/.
+# Nothing here is required to run WebSecScan itself.
