@@ -37,7 +37,7 @@ and a **concrete fix**.
 Requires only the Python standard library (3.8+) — nothing to install.
 
 ```bash
-git clone https://github.com/sudo-root-750/WebSecScan.git
+git clone https://github.com/sudoDaniel-404/WebSecScan.git
 cd WebSecScan
 python3 main.py example.com
 ```
